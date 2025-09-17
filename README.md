@@ -3,15 +3,15 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=likkithaaaa&label=Profile%20views&color=0e75b6&style=flat" alt="likkithaaaa" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=chandraharshavasa" alt="chandraharshavasa" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=likkithaaaa" alt="likkithaaaa" /></a> </p>
 
-- 🔭 I’m currently working on **Front-end Development**
+- 🔭 I’m currently working on **Full Stack Developer**
 
 - 🌱 I’m currently learning **Full Stack Development**
 
-- 👨‍💻 All of my projects are available at [https://chandraharshavasa.github.io/Protfolio-website/index.html](https://chandraharshavasa.github.io/Protfolio-website/index.html)
+- 👨‍💻 All of my projects are available at [https://likkithaaaa.github.io/Protfolio-website/index.html](https://chandraharshavasa.github.io/Protfolio-website/index.html)
 
-- 📫 How to reach me **chandraharshavasa@gmail.com**
+- 📫 How to reach me **vadlalikitha09@gmail.com**
 
 - 📄 Know about my experiences https://drive.google.com/file/d/1temr3Dd0-vY-qX3KNG583b28s6dzsvWb/view?usp=sharing
 
